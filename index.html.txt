@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Will You Be My Girlfriend?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Hey You ❤️</h1>
+    <p>From the moment I met you, everything changed.<br>
+       You make my world brighter, my heart fuller, and my smile bigger.</p>
+    <h2>Will you be my girlfriend?</h2>
+    <div class="buttons">
+      <button onclick="alert('Yay! ❤️')">Yes</button>
+      <button onclick="alert('You said Yes anyway! 😄')">Also Yes</button>
+    </div>
+  </div>
+  <div class="hearts"></div>
+</body>
+</html>
